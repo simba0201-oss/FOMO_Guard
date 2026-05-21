@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="FOMO Guard">
+  <rect width="512" height="512" rx="118" fill="#eef5ef" />
+  <circle cx="256" cy="256" r="174" fill="#213a34" />
+  <text
+    x="256"
+    y="284"
+    fill="#f7fbf5"
+    font-family="Avenir Next, Apple SD Gothic Neo, Noto Sans KR, sans-serif"
+    font-size="124"
+    font-weight="900"
+    letter-spacing="-6"
+    text-anchor="middle"
+  >FG</text>
+</svg>

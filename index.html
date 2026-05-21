@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#213a34" />
+    <meta name="apple-mobile-web-app-title" content="FOMO Guard" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <title>FOMO Guard</title>
+    <link rel="icon" href="./assets/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="stylesheet" href="./src/styles.css" />
+  </head>
+  <body>
+    <div class="ambient ambient-a"></div>
+    <div class="ambient ambient-b"></div>
+    <div class="app-shell">
+      <header class="topbar">
+        <button class="brand-button" type="button" data-route="home" aria-label="홈으로 이동">
+          <span class="brand-mark">FG</span>
+          <span>
+            <strong>FOMO Guard</strong>
+            <small>자기 점검 대시보드</small>
+          </span>
+        </button>
+        <nav class="nav-actions" aria-label="주요 화면">
+          <button type="button" data-route="records">기록</button>
+          <button type="button" data-route="home">홈</button>
+        </nav>
+      </header>
+
+      <main id="app" aria-live="polite"></main>
+    </div>
+
+    <script type="module" src="./src/app.js"></script>
+  </body>
+</html>

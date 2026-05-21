@@ -1,0 +1,23 @@
+{
+  "name": "FOMO Guard",
+  "short_name": "FOMO Guard",
+  "description": "종목 추천이 아니라 매매 전 자기 점검을 돕는 앱",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#eef5ef",
+  "theme_color": "#213a34",
+  "icons": [
+    {
+      "src": "./assets/apple-touch-icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./assets/icon.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
